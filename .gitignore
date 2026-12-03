@@ -52,6 +52,35 @@ coverage.xml
 .pytest_cache/
 cover/
 
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Model weights
+*.pt
+*.pth
+*.onnx
+
+# Dataset
+data/
+datasets/
+
+# Training runs
+runs/
+wandb/
+
+# IDE
+.vscode/
+.idea/
+
+# System files
+.DS_Store
+
 # Translations
 *.mo
 *.pot
